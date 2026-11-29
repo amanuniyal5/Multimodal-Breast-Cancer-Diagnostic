@@ -136,7 +136,7 @@ docs/
   DATASET.md            dataset study; PIPELINE_AND_MODELS.md, ADA.md, NOVELTY_RESEARCH.md, archive/
 comms/LOG.md            append-only team log
 scripts/                all analysis code (scripts/bench/ = shared benchmark harness);  jobs/  SLURM jobs for Ada
-app/                    ReceptorCheck research demo (Streamlit) and its case bundles
+app/                    ReceptorCheck research demo (Streamlit): AI-lab pages (app/ai_lab/) + clinical view, case bundles
 data/metadata/          small TCGA metadata tables, frozen-slide manifest, IDC slide listing (committed)
 data/splits/folds.csv   fixed site-grouped folds used by every experiment
 results/                result tables, predictions, attention figures (committed; features are not)
