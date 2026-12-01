@@ -172,7 +172,9 @@ vs 0.881). The borderline ER-RPPA interaction is one of many tests and is not in
 
 Sections of one tumour look alike (feature cosine 0.92 vs 0.71 between patients) and predictions agree well, but about
 one binary ER call in ten changes between two sections a few millimetres apart; the flipped pairs sit at the decision
-threshold (median |mean P − 0.5| = 0.06, vs 0.42 for pairs that agree). The RNA-trained model is somewhat more reproducible.
+threshold (median |mean P − 0.5| = 0.06, vs 0.42 for pairs that agree). With mean pooling the RNA-trained model flipped
+fewer calls (7.6% vs 10.9%), but this does not replicate with the ABMIL head (8.7% vs 7.9%); the robust result is the
+overall flip rate of about 8-11% with either head, not a difference between the two labels.
 
 ## 5.6 Where the model looks
 
